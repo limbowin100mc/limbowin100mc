@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+<h3 align="center">🎧 Recently Played</h3>
+
+<p align="center">
+  <a href="https://open.spotify.com/user/31tuog5ccu3vkpenyibvlyszjk2q">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31tuog5ccu3vkpenyibvlyszjk2q" alt="Spotify recently played" />
+  </a>
+</p>
+
 <!--
 **limbowin100mc/limbowin100mc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

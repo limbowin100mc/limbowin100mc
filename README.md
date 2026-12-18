@@ -12,6 +12,12 @@
 
 <br /><br />
 
+<h3>📈 Contributions</h3>
+
+<img src="./profile-3d-contrib/profile-sxseth.svg" width="100%" alt="3D contribution graph" />
+
+<br /><br />
+
 <h3>🎧 Recently Played</h3>
 
 <a href="https://open.spotify.com/user/31tuog5ccu3vkpenyibvlyszjk2q">

@@ -1,4 +1,5 @@
 name: GitHub-Profile-3D-Contrib
+# Rebuilds the 3D contribution graph and the contribution snake.
 
 on:
   schedule: # every day at 00:00 UTC
@@ -19,11 +20,16 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-settings.json
+      - uses: Platane/snk/svg-only@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?color_snake=#f2f2f2&color_dots=#161b22,#3b4048,#6e747d,#aab0b8,#f2f2f2
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A .
-          if git commit -m "Update 3D contribution graph"; then
+          if git commit -m "Update contribution graph and snake"; then
             git push
           fi

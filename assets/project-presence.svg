@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="196" viewBox="0 0 280 196">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1e24"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b9098"/><stop offset=".45" stop-color="#30363d"/><stop offset="1" stop-color="#1b1f24"/></linearGradient>
+<radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(44 44) scale(140)"><stop offset="0" stop-color="#ffffff" stop-opacity=".09"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+.h{font:700 20px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#ffffff}
+.d{font:400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#aab0b8}
+.t{font:600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#c9c9c9;letter-spacing:.3px}
+.s{font:600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#7d8590}
+</style>
+<rect x=".75" y=".75" width="278.5" height="194.5" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
+<rect x=".75" y=".75" width="278.5" height="194.5" rx="14" fill="url(#glow)"/>
+<rect x="22" y="22" width="44" height="44" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g transform="translate(44 44)"><circle r="4" fill="#f2f2f2"/><path d="M-9 -9a13 13 0 0 0 0 18M9 -9a13 13 0 0 1 0 18" fill="none" stroke="#c9c9c9" stroke-width="2.2" stroke-linecap="round"/><path d="M-15 -15a21 21 0 0 0 0 30M15 -15a21 21 0 0 1 0 30" fill="none" stroke="#6e747d" stroke-width="2.2" stroke-linecap="round"/></g>
+<text x="80" y="51" class="h">Presence Hub</text>
+
+<text x="22" y="98" class="d">Your browser as your Discord</text><text x="22" y="118" class="d">status: YouTube, Kick, Spotify,</text><text x="22" y="138" class="d">SoundCloud, covers and all.</text>
+<rect x="22" y="156" width="92" height="24" rx="12" fill="#161b22" stroke="#30363d"/><text x="68" y="172" class="t" text-anchor="middle">JavaScript</text><rect x="122.0" y="156" width="69" height="24" rx="12" fill="#161b22" stroke="#30363d"/><text x="157" y="172" class="t" text-anchor="middle">Discord</text>
+</svg>

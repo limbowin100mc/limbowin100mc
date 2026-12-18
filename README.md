@@ -37,14 +37,6 @@ const sxseth = {
 
 <br /><br />
 
-<h3>🚀 Featured Projects</h3>
-
-<a href="https://github.com/limbowin100mc/SX-Whisper"><img src="./assets/project-whisper.svg" width="32%" alt="SX Whisper" /></a>
-<a href="https://github.com/limbowin100mc/DiscordConn"><img src="./assets/project-presence.svg" width="32%" alt="Presence Hub" /></a>
-<a href="https://github.com/limbowin100mc/sxshot"><img src="./assets/project-sxshot.svg" width="32%" alt="SXshot" /></a>
-
-<br /><br />
-
 <h3>📈 Contributions</h3>
 
 <img src="./profile-3d-contrib/profile-sxseth.svg" width="100%" alt="3D contribution graph" />
@@ -58,7 +50,7 @@ const sxseth = {
 <h3>🎧 Recently Played</h3>
 
 <a href="https://open.spotify.com/user/31tuog5ccu3vkpenyibvlyszjk2q">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31tuog5ccu3vkpenyibvlyszjk2q" alt="Spotify recently played" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31tuog5ccu3vkpenyibvlyszjk2q&count=10&width=690&radius=19" alt="Spotify recently played" />
 </a>
 
 <br /><br />

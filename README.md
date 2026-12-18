@@ -9,7 +9,7 @@
 <a href="https://kick.com/sxsetg"><img src="https://img.shields.io/badge/Kick-161b22?style=for-the-badge&logo=kick&logoColor=white" alt="Kick" /></a>
 <a href="https://discord.gg/HFX54ESA5P"><img src="https://img.shields.io/badge/Discord-161b22?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="https://x.com/anonimno16"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://t.me/+5TFh66vr7HkyNjlk"><img src="https://img.shields.io/badge/Telegram-161b22?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://t.me/sxsethh"><img src="https://img.shields.io/badge/Telegram-161b22?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 
 <br /><br />
 

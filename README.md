@@ -22,7 +22,7 @@ const sxseth = {
   role: "Developer",
   age: 23,
   building: ["Discord bots", "Kick tools", "desktop apps", "websites"],
-  code: ["TypeScript", "JavaScript", "Rust", "Java"],
+  code: ["TypeScript", "Python", "JavaScript", "Rust", "Java"],
   vibe: "ship it, then make it pretty",
 };
 ```
@@ -35,21 +35,21 @@ const sxseth = {
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /></a>&nbsp;&nbsp;
 <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /></a>&nbsp;&nbsp;
+<a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" /></a>&nbsp;&nbsp;
 <a href="https://www.rust-lang.org" title="Rust"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48" height="48" alt="Rust" /></a>&nbsp;&nbsp;
 <a href="https://dev.java" title="Java"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" height="48" alt="Java" /></a>&nbsp;&nbsp;
 <a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js" /></a>&nbsp;&nbsp;
 <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React" /></a>&nbsp;&nbsp;
-<a href="https://nextjs.org" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js" /></a>&nbsp;&nbsp;
-<a href="https://vuejs.org" title="Vue"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="48" height="48" alt="Vue" /></a>
+<a href="https://nextjs.org" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js" /></a>
 
+<a href="https://vuejs.org" title="Vue"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="48" height="48" alt="Vue" /></a>&nbsp;&nbsp;
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML5" /></a>&nbsp;&nbsp;
 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS3" /></a>&nbsp;&nbsp;
 <a href="https://tailwindcss.com" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS" /></a>&nbsp;&nbsp;
 <a href="https://discord.js.org" title="discord.js"><img src="https://skillicons.dev/icons?i=discordjs&theme=dark" width="48" height="48" alt="discord.js" /></a>&nbsp;&nbsp;
 <a href="https://www.cloudflare.com" title="Cloudflare"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" height="48" alt="Cloudflare" /></a>&nbsp;&nbsp;
 <a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL" /></a>&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/API" title="APIs"><img src="./assets/icons/api.svg" width="48" height="48" alt="APIs" /></a>&nbsp;&nbsp;
-<a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" /></a>
+<a href="https://expressjs.com" title="Express"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" height="48" alt="Express" /></a>
 
 <br /><br />
 

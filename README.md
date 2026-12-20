@@ -13,7 +13,8 @@
 
 <br /><br />
 
-<h3>👨‍💻 About Me</h3>
+<img src="./assets/headings/about.svg" alt="About Me" />
+<br /><br />
 
 </div>
 
@@ -31,7 +32,8 @@ const sxseth = {
 
 <br />
 
-<h3>🛠️ Tech Stack</h3>
+<img src="./assets/headings/stack.svg" alt="Tech Stack" />
+<br /><br />
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /></a>&nbsp;&nbsp;
 <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /></a>&nbsp;&nbsp;
@@ -53,7 +55,8 @@ const sxseth = {
 
 <br /><br />
 
-<h3>📈 Contributions</h3>
+<img src="./assets/headings/contributions.svg" alt="Contributions" />
+<br /><br />
 
 <img src="./profile-3d-contrib/profile-sxseth.svg" width="100%" alt="3D contribution graph" />
 
@@ -63,7 +66,8 @@ const sxseth = {
 
 <br /><br />
 
-<h3>🎧 Recently Played</h3>
+<img src="./assets/headings/spotify.svg" alt="Recently Played" />
+<br /><br />
 
 <a href="https://open.spotify.com/user/31tuog5ccu3vkpenyibvlyszjk2q">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31tuog5ccu3vkpenyibvlyszjk2q&count=10&width=690&radius=19" alt="Spotify recently played" />

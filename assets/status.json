@@ -1,0 +1,48 @@
+{
+ "kick": {
+  "live": false,
+  "title": "",
+  "viewers": null,
+  "category": "",
+  "followers": 454
+ },
+ "github": {
+  "year": 551,
+  "week": 56,
+  "streak": 1,
+  "last30": [
+   0,
+   0,
+   0,
+   6,
+   0,
+   2,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   1,
+   4,
+   1,
+   4,
+   6,
+   4,
+   12,
+   19,
+   10,
+   3,
+   8,
+   6,
+   20,
+   2,
+   27,
+   0,
+   1,
+   0
+  ],
+  "best": 27,
+  "top": "JavaScript"
+ }
+}

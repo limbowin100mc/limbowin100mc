@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-sxseth-light.svg",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#1f2328",
+  "strongColor": "#000000",
+  "weakColor": "#8c959f",
+  "radarColor": "#57606a",
+  "growingAnimation": true,
+  "contribColors": ["#eaeef2", "#c9d1d9", "#8c959f", "#57606a", "#1f2328"]
+}

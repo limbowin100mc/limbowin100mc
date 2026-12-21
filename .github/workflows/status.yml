@@ -1,0 +1,33 @@
+name: Right-Now-Status
+# Redraws the "Right now" panel: Kick live status, contributions, streak, last 30 days.
+
+on:
+  schedule: # every 15 minutes
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-push
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Draw the panel
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/status.py
+      - name: Commit & Push (only when something changed)
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add assets/status.svg assets/status-light.svg assets/status.json
+          if git commit -m "Update right now panel"; then
+            git pull --rebase
+            git push
+          fi

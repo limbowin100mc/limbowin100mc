@@ -9,13 +9,18 @@ OUT = Path(sys.argv[1])
 
 
 def pic(dark, light, alt, extra="", href=None, title=None):
-    """Theme-switching image. A link goes inside the picture: GitHub wraps a bare image in a link of
-    its own, and around a picture that already sits in a link that breaks the markup."""
-    img = f'<img src="{dark}" alt="{alt}"{extra} />'
+    """Theme-switching image.
+
+    Without a link: a <picture>, which GitHub swaps by theme. With a link that does not work (GitHub only
+    swaps an image sitting directly in the picture), so a linked image is written twice, each in a link
+    whose address ends in #gh-dark-mode-only or #gh-light-mode-only: GitHub hides the one for the other
+    theme. The fragment does not change where the link goes."""
     if href:
         t = f' title="{title}"' if title else ""
-        img = f'<a href="{href}"{t}>{img}</a>'
-    return f'<picture><source media="(prefers-color-scheme: light)" srcset="{light}" />{img}</picture>'
+        return (f'<a href="{href}#gh-dark-mode-only"{t}><img src="{dark}" alt="{alt}"{extra} /></a>'
+                f'<a href="{href}#gh-light-mode-only"{t}><img src="{light}" alt="{alt}"{extra} /></a>')
+    return (f'<picture><source media="(prefers-color-scheme: light)" srcset="{light}" />'
+            f'<img src="{dark}" alt="{alt}"{extra} /></picture>')
 
 
 def heading(slug, alt):

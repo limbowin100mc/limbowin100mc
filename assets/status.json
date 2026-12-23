@@ -8,10 +8,9 @@
  },
  "github": {
   "year": 556,
-  "week": 55,
+  "week": 35,
   "streak": 3,
   "last30": [
-   0,
    0,
    6,
    0,
@@ -40,7 +39,8 @@
    0,
    1,
    2,
-   3
+   3,
+   0
   ],
   "best": 27,
   "top": "JavaScript"

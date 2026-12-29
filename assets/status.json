@@ -7,8 +7,8 @@
   "followers": 454
  },
  "github": {
-  "year": 569,
-  "week": 10,
+  "year": 572,
+  "week": 13,
   "streak": 2,
   "last30": [
    0,
@@ -40,9 +40,9 @@
    0,
    0,
    1,
-   3
+   6
   ],
-  "best": 3,
+  "best": 6,
   "top": "TypeScript"
  }
 }
